@@ -1,0 +1,68 @@
+name: 야근근무일지 입력
+description: 개인별 야간/휴일 근무 신청 (하이웍스 취합용)
+title: '[야근근무] '
+body:
+  - type: markdown
+    attributes:
+      value: '회사 승인된 비공개 저장소에서만 입력하세요. 같은 근무일의 수정은 기존 Issue를 수정하고 새로 만들지 마세요.'
+  - type: input
+    id: date
+    attributes:
+      label: 근무일
+      placeholder: YYYY-MM-DD
+    validations:
+      required: true
+  - type: input
+    id: employee
+    attributes:
+      label: 성명
+    validations:
+      required: true
+  - type: input
+    id: department
+    attributes:
+      label: 부서
+    validations:
+      required: true
+  - type: input
+    id: rank
+    attributes:
+      label: 직급
+      placeholder: 사원
+    validations:
+      required: true
+  - type: input
+    id: project
+    attributes:
+      label: 용역명
+    validations:
+      required: true
+  - type: textarea
+    id: duties
+    attributes:
+      label: 업무 내용
+    validations:
+      required: true
+  - type: input
+    id: start
+    attributes:
+      label: 시작 시간
+      placeholder: '18:00'
+    validations:
+      required: true
+  - type: input
+    id: finish
+    attributes:
+      label: 종료 시간
+      placeholder: '21:00'
+    validations:
+      required: true
+  - type: input
+    id: break_minutes
+    attributes:
+      label: 휴게시간(분)
+      placeholder: '0'
+  - type: input
+    id: note
+    attributes:
+      label: 비고
